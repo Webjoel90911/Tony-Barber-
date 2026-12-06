@@ -27,7 +27,7 @@
       "items": [
         {
           "name": "Corte Clásico",
-          "price": "10",
+          "price": "15",
           "badge": "",
           "features": [
             "Escolares"
@@ -35,7 +35,7 @@
         },
         {
           "name": "Corte Clásico Plus",
-          "price": "15",
+          "price": "20",
           "badge": "",
           "features": [
             "Corte clásico normal y en capas",
@@ -51,13 +51,13 @@
       "items": [
         {
           "name": "Degradado",
-          "price": "20",
+          "price": "25",
           "badge": "",
           "features": []
         },
         {
           "name": "Degradado Plus",
-          "price": "25",
+          "price": "30",
           "badge": "",
           "features": [
             "Corte degradado",
@@ -73,7 +73,7 @@
       "items": [
         {
           "name": "Premium",
-          "price": "35",
+          "price": "45",
           "badge": "PREMIUM",
           "features": [
             "Asesoramiento",
@@ -85,7 +85,7 @@
         },
         {
           "name": "VIP",
-          "price": "60",
+          "price": "70",
           "badge": "VIP",
           "features": [
             "Asesoramiento",
